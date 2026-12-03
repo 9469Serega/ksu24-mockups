@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KSU24 — освітня програма</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F8FAFC}
+.app{font-family:'Montserrat','Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;line-height:1.5;color:#1E293B;background:#F8FAFC;-webkit-font-smoothing:antialiased}
+.app *{box-sizing:border-box}
+.app h1,.app h2,.app h3,.app p,.app ul,.app ol,.app dl,.app dd,.app figure{margin:0}
+.app ul,.app ol{padding:0;list-style:none}
+.app h1{font-size:30px;line-height:1.25;font-weight:700;color:#1E3A8A}
+.app h2{font-size:24px;line-height:1.3;font-weight:600;color:#1E3A8A}
+.app h3{font-size:18px;line-height:1.35;font-weight:500;color:#1E3A8A}
+.app a{color:#1E3A8A;text-underline-offset:3px}
+.app :focus-visible{outline:3px solid #1E3A8A;outline-offset:2px}
+.app .muted{color:#475569}
+.app .small{font-size:14px;line-height:1.45}
+.app .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.app .skip{position:absolute;left:8px;top:-72px;z-index:20;background:#FFFFFF;color:#1E3A8A;padding:12px 16px;border-radius:8px;border:2px solid #1E3A8A;font-weight:600}
+.app .skip:focus{top:8px}
+.app .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 20px;border-radius:8px;border:2px solid transparent;font-family:inherit;font-size:16px;font-weight:600;line-height:1.25;text-decoration:none;cursor:pointer;transition:background-color 200ms cubic-bezier(.2,0,0,1),border-color 200ms cubic-bezier(.2,0,0,1)}
+.app a.btn-cta,.app button.btn-cta{background:#F59E0B;border-color:#F59E0B;color:#1E293B}
+.app a.btn-cta:hover,.app button.btn-cta:hover{background:#D97706;border-color:#D97706;color:#1E293B}
+.app a.btn-sec,.app button.btn-sec{background:transparent;border-color:#1E3A8A;color:#1E3A8A}
+.app a.btn-sec:hover,.app button.btn-sec:hover{background:#DBEAFE;color:#1E3A8A}
+.app a.btn-txt,.app button.btn-txt{background:transparent;color:#1E3A8A;padding:10px 12px}
+.app a.btn-txt:hover,.app button.btn-txt:hover{background:#DBEAFE}
+.app .chip{display:inline-flex;align-items:center;gap:6px;min-height:28px;padding:2px 10px;border-radius:999px;font-size:14px;font-weight:600;line-height:1.3;white-space:nowrap}
+.app .chip-blue{background:#DBEAFE;color:#0F2042}
+.app .chip-amber{background:#FEF3C7;color:#451A03}
+.app .chip-neutral{background:#E2E8F0;color:#1E293B}
+.app .chip-outline{background:#FFFFFF;color:#B45309;border:1px solid #B45309}
+.app .card{background:#FFFFFF;border:1px solid #CBD5E1;border-radius:12px}
+.app .shadow{box-shadow:0 1px 2px rgba(0,0,0,.30),0 2px 6px 2px rgba(0,0,0,.15)}
+.app .logo{display:inline-flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;color:#1E3A8A;font-weight:700;font-size:20px}
+.app .logo-mark{width:36px;height:36px;border-radius:8px;background:#1E3A8A;color:#FFFFFF;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.app .logo-w,.app .topbar .logo-w{color:#FFFFFF}
+.app .logo-mark-w{background:#FFFFFF;color:#1E3A8A}
+.app .avatar{width:40px;height:40px;border-radius:999px;background:#DBEAFE;color:#0F2042;font-weight:700;font-size:14px;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.app .field{width:100%;min-height:44px;padding:0 14px;border:1px solid #475569;border-radius:8px;font-family:inherit;font-size:16px;color:#1E293B;background:#FFFFFF}
+.app .field::placeholder{color:#475569;opacity:1}
+.app .field:focus{outline:3px solid #1E3A8A;outline-offset:1px;border-color:#1E3A8A}
+.app .lbl{display:block;font-size:14px;font-weight:600;color:#1E293B;margin-bottom:6px}
+@media (prefers-reduced-motion:reduce){.app *{transition:none!important;animation:none!important}}
+
+.app .topbar{background:#1E3A8A;color:#FFFFFF}
+.app .topbar a{color:#FFFFFF}
+.app .topbar :focus-visible{outline-color:#FFFFFF}
+.app .tb-in{max-width:1440px;margin:0 auto;padding:12px 32px;min-height:72px;display:flex;align-items:center;gap:16px}
+.app .tb-right{margin-left:auto;display:flex;align-items:center;gap:8px}
+.app .iconbtn{position:relative;width:44px;height:44px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.app .iconbtn:hover,.app .userchip:hover{outline:2px solid #FFFFFF}
+.app .badge{position:absolute;top:0;right:-2px;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:#FEF3C7;color:#451A03;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.app .userchip{display:flex;align-items:center;gap:10px;min-height:44px;padding:2px 8px 2px 4px;border-radius:8px;text-decoration:none}
+.app .uc-text{display:flex;flex-direction:column;line-height:1.25}
+.app .uc-name{font-size:14px;font-weight:600}
+.app .uc-role{font-size:13px}
+.app .layout{flex:1;width:100%;max-width:1440px;margin:0 auto;padding:24px 32px 40px;display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+.app .side{flex:1 1 248px;min-width:0}
+.app .content{flex:999 1 560px;min-width:0}
+.app .side-card{padding:12px}
+.app .side-list{display:flex;flex-direction:column;gap:4px}
+.app a.nav-item{display:flex;align-items:center;gap:12px;min-height:44px;padding:8px 12px;border-radius:8px;text-decoration:none;color:#1E293B;font-weight:500;transition:background-color 200ms cubic-bezier(.2,0,0,1)}
+.app a.nav-item:hover{background:#E2E8F0}
+.app a.nav-item.cur{background:#DBEAFE;color:#0F2042;font-weight:600}
+.app .nav-count{margin-left:auto;min-width:24px;height:24px;padding:0 6px;border-radius:999px;background:#1E3A8A;color:#FFFFFF;font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
+.app .page-head{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;justify-content:space-between;margin-bottom:24px}
+.app .page-head p{margin-top:4px}
+.app .card-h{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:20px 24px 16px}
+.app .card-h h2{font-size:21px}
+.app .card-f{padding:8px 12px 12px;border-top:1px solid #CBD5E1}
+.app .app-foot{padding:20px 32px;border-top:1px solid #CBD5E1;background:#FFFFFF;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;font-size:14px;color:#475569}
+.app .app-foot a{display:inline-flex;align-items:center;min-height:44px}
+@media (max-width:860px){
+ .app .side-list{flex-direction:row;overflow-x:auto;gap:8px;padding-bottom:2px}
+ .app a.nav-item{white-space:nowrap}
+ .app .nav-count{margin-left:4px}
+}
+@media (max-width:760px){
+ .app h1{font-size:25px}
+ .app .tb-in{padding:10px 16px}
+ .app .layout{padding:16px 16px 32px}
+ .app .uc-text{display:none}
+ .app .card-h{padding:16px 16px 12px}
+ .app .app-foot{padding:8px 16px}
+ .app .page-head .btn{width:100%}
+}
+
+.app .tbl-wrap{overflow-x:auto}
+.app table.rt{width:100%;border-collapse:collapse;font-size:15px}
+.app .rt th{text-align:left;font-weight:600;font-size:14px;color:#475569;padding:12px 16px;border-bottom:1px solid #CBD5E1;background:#F8FAFC;white-space:nowrap}
+.app .rt td{padding:12px 16px;border-bottom:1px solid #CBD5E1;vertical-align:middle}
+.app .rt th.num,.app .rt td.num{text-align:right}
+.app .rt tbody tr:last-child td{border-bottom:0}
+.app .rt tfoot td{font-weight:600;background:#F8FAFC;border-top:1px solid #CBD5E1;border-bottom:0}
+.app .rt td.name{font-weight:600}
+@media (max-width:720px){
+ .app .rt thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ .app .rt,.app .rt tbody,.app .rt tfoot,.app .rt tr,.app .rt td{display:block}
+ .app .rt tr{padding:12px 16px;border-bottom:1px solid #CBD5E1}
+ .app .rt tbody tr:last-child{border-bottom:0}
+ .app .rt td{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:4px 0;border:0;text-align:right}
+ .app .rt td::before{content:attr(data-label);color:#475569;font-size:14px;font-weight:500;text-align:left;flex:none}
+ .app .rt td.name{display:block;text-align:left;padding-bottom:6px}
+ .app .rt td.name::before{display:none}
+ .app .rt tfoot td{background:transparent;border:0}
+ .app .rt td:empty{display:none}
+}
+
+.app .dlayout{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+.app .dlist{flex:3 1 520px;min-width:0}
+.app .droute{flex:2 1 340px;min-width:0}
+.app .dtool{display:flex;flex-wrap:wrap;gap:12px;padding:20px 24px;align-items:center;justify-content:space-between}
+.app .search{position:relative;flex:1 1 260px;max-width:420px}
+.app .search .field{padding-left:42px}
+.app .search svg{position:absolute;left:12px;top:11px;color:#475569;pointer-events:none}
+.app .doc-btn{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:44px;padding:4px 0;border:0;background:transparent;font-family:inherit;text-align:left;cursor:pointer;color:#1E3A8A}
+.app .doc-btn .dt{font-weight:600;font-size:15px;line-height:1.35;text-decoration:underline;text-underline-offset:3px}
+.app .doc-btn .small{color:#475569;font-weight:400}
+.app .docrow td{transition:background-color 200ms cubic-bezier(.2,0,0,1)}
+.app .docrow:hover td{background:#F8FAFC}
+.app .docrow.is-sel td{background:#DBEAFE}
+.app .route-h{padding:20px 24px 8px}
+.app .route-h h2{font-size:21px}
+.app .steps{padding:16px 24px 8px}
+.app .step{display:grid;grid-template-columns:32px 1fr;gap:16px;position:relative;padding-bottom:22px}
+.app .step:not(:last-child)::before{content:'';position:absolute;left:15px;top:34px;bottom:2px;width:2px;background:#CBD5E1}
+.app .mk{width:32px;height:32px;border-radius:999px;display:flex;align-items:center;justify-content:center;border:2px solid #475569;background:#FFFFFF;color:#475569}
+.app .mk-done{background:#1E3A8A;border-color:#1E3A8A;color:#FFFFFF}
+.app .mk-now{background:#FEF3C7;border-color:#B45309;color:#451A03}
+.app .mk-ret{background:#FFFFFF;border-color:#B45309;color:#B45309}
+.app .step-who{font-weight:600;line-height:1.35}
+.app .note{margin:0 24px 8px;padding:12px 14px;border-radius:8px;background:#FEF3C7;color:#451A03;font-size:14px;font-weight:500}
+.app .route-a{display:flex;flex-wrap:wrap;gap:8px;padding:12px 24px 20px;border-top:1px solid #CBD5E1}
+@media (max-width:760px){
+ .app .dtool{padding:16px}
+ .app .route-h,.app .steps{padding-left:16px;padding-right:16px}
+ .app .route-a{padding:12px 16px 16px}
+ .app .note{margin-left:16px;margin-right:16px}
+ .app .docrow{display:block}
+}
+</style>
+</helmet>
+<div class="app" style="min-height:1247px;display:flex;flex-direction:column">
+<a class="skip" href="#main">Перейти до змісту</a>
+<header class="topbar"><div class="tb-in"><a class="logo logo-w" href="Cabinet.dc.html" aria-label="KSU24 — кабінет"><span class="logo-mark logo-mark-w"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M22 9l-10 -4l-10 4l10 4l10 -4v6"/><path d="M6 10.6v5.4a6 3 0 0 0 12 0v-5.4"/></svg></span><span>KSU24</span></a><div class="tb-right"><a class="iconbtn" href="#main" aria-label="Сповіщення: 3 нові"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M10 5a2 2 0 1 1 4 0a7 7 0 0 1 4 6v3a4 4 0 0 0 2 3h-16a4 4 0 0 0 2 -3v-3a7 7 0 0 1 4 -6"/><path d="M9 17v1a3 3 0 0 0 6 0v-1"/></svg><span class="badge" aria-hidden="true">3</span></a><a class="userchip" href="#main" aria-label="Профіль: Петро Іваненко, студент"><span class="avatar" aria-hidden="true">ПІ</span><span class="uc-text"><span class="uc-name">Петро Іваненко</span><span class="uc-role">Студент, група 361</span></span></a></div></div></header><div class="layout"><aside class="side"><nav class="card side-card" aria-label="Основна навігація"><ul class="side-list"><li><a class="nav-item" href="Cabinet.dc.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M5 12l-2 0l9 -9l9 9l-2 0"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7"/><path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6"/></svg><span>Головна</span></a></li><li><a class="nav-item" href="#main"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12z"/><path d="M16 3v4"/><path d="M8 3v4"/><path d="M4 11h16"/><path d="M8 15h2v2h-2z"/></svg><span>Розклад</span></a></li><li><a class="nav-item" href="Gradebook.dc.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M19 4v16h-12a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12z"/><path d="M19 16h-12a2 2 0 0 0 -2 2"/><path d="M9 8h6"/></svg><span>Залікова книжка</span></a></li><li><a class="nav-item" href="Documents.dc.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M14 3v4a1 1 0 0 0 1 1h4"/><path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z"/><path d="M9 9h1"/><path d="M9 13h6"/><path d="M9 17h6"/></svg><span>Документообіг</span><span class="nav-count" aria-label="2 нових">2</span></a></li><li><a class="nav-item" href="#main"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M8 9h8"/><path d="M8 13h6"/><path d="M18 4a3 3 0 0 1 3 3v8a3 3 0 0 1 -3 3h-5l-5 3v-3h-2a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3h12z"/></svg><span>Повідомлення</span><span class="nav-count" aria-label="3 нових">3</span></a></li><li><a class="nav-item cur" href="#main" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M13 5h8"/><path d="M13 9h5"/><path d="M13 15h8"/><path d="M13 19h5"/><path d="M3 4m0 1a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z"/><path d="M3 14m0 1a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1z"/></svg><span>Освітні програми</span></a></li></ul></nav></aside>
+<main id="main" class="content">
+<div class="page-head"><div><h1>Освітня програма</h1><p class="muted">122 Комп’ютерні науки · бакалавр · 240 кредитів ЄКТС</p></div><button type="button" class="btn btn-cta"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg>Обрати дисципліни</button></div><div style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 16px"><div class="card" style="padding: 20px; display: flex; flex-direction: column; gap: 4px"><span class="muted small">Опановано</span><span style="font-size: 25px; font-weight: 700; line-height: 1.2; color: #1E3A8A">120 із 240</span><span class="muted small">кредитів ЄКТС</span></div><div class="card" style="padding: 20px; display: flex; flex-direction: column; gap: 4px"><span class="muted small">Вивчається зараз</span><span style="font-size: 25px; font-weight: 700; line-height: 1.2; color: #1E3A8A">30</span><span class="muted small">кредитів у 5 семестрі</span></div><div class="card" style="padding: 20px; display: flex; flex-direction: column; gap: 4px"><span class="muted small">Заплановано</span><span style="font-size: 25px; font-weight: 700; line-height: 1.2; color: #1E3A8A">90</span><span class="muted small">кредитів до завершення</span></div></div>
+<section class="card" style="padding: 20px 24px; display: flex; flex-direction: column; gap: 10px" aria-label="Прогрес програми"><div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px"><span style="font-weight: 600">Прогрес програми</span><span class="muted small">50% опановано</span></div><div role="img" aria-label="Опановано 50 відсотків програми" style="height: 12px; border-radius: 999px; background: #E2E8F0; overflow: hidden"><div style="width: 50%; height: 100%; background: #1E3A8A"></div></div></section>
+<section class="card" style="overflow: hidden" aria-labelledby="comp-title"><div style="padding: 20px 24px 16px"><h2 style="font-size: 21px" id="comp-title">Освітні компоненти</h2></div><div style="overflow-x: auto"><dc-t-table aria-labelledby="comp-title" style="width: 100%; min-width: 640px; border-collapse: collapse"><dc-t-thead><dc-t-tr><dc-t-th scope="col" style="text-align: left; font-size: 14px; font-weight: 600; color: #475569; background: #F8FAFC; padding: 12px 16px; white-space: nowrap; padding-left: 24px">Компонент</dc-t-th><dc-t-th scope="col" style="text-align: left; font-size: 14px; font-weight: 600; color: #475569; background: #F8FAFC; padding: 12px 16px; white-space: nowrap">Кредити ЄКТС</dc-t-th><dc-t-th scope="col" style="text-align: left; font-size: 14px; font-weight: 600; color: #475569; background: #F8FAFC; padding: 12px 16px; white-space: nowrap">Семестр</dc-t-th><dc-t-th scope="col" style="text-align: left; font-size: 14px; font-weight: 600; color: #475569; background: #F8FAFC; padding: 12px 16px; white-space: nowrap">Статус</dc-t-th></dc-t-tr></dc-t-thead><dc-t-tbody><dc-t-tr><dc-t-th scope="row" style="text-align: left; font-weight: 600; padding: 14px 16px 14px 24px; border-top: 1px solid #CBD5E1">Вища математика</dc-t-th><dc-t-td style="padding: 14px 16px; border-top: 1px solid #CBD5E1">6</dc-t-td><dc-t-td style="padding: 14px 16px; border-top: 1px solid #CBD5E1">1 семестр</dc-t-td><dc-t-td style="padding: 14px 24px 14px 16px; border-top: 1px solid #CBD5E1"><span class="chip chip-blue"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5L20 7"></path></svg>Опановано</span></dc-t-td></dc-t-tr><dc-t-tr><dc-t-th scope="row" style="text-align: left; font-weight: 600; padding: 14px 16px 14px 24px; border-top: 1px solid #CBD5E1">Основи програмування</dc-t-th><dc-t-td style="padding: 14px 16px; border-top: 1px solid #CBD5E1">7</dc-t-td><dc-t-td style="padding: 14px 16px; border-top: 1px solid #CBD5E1">1 семестр</dc-t-td><dc-t-td style="padding: 14px 24px 14px 16px; border-top: 1px solid #CBD5E1"><span class="chip chip-blue"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5L20 7"></path></svg>Опановано</span></dc-t-td></dc-t-tr><dc-t-tr><dc-t-th scope="row" style="text-align: left; font-weight: 600; padding: 14px 16px 14px 24px; border-top: 1px solid #CBD5E1">Алгоритми та структури даних</dc-t-th><dc-t-td style="padding: 14px 16px; border-top: 1px solid #CBD5E1">7</dc-t-td><dc-t-td style="padding: 14px 16px; border-top: 1px solid #CBD5E1">2 семестр</dc-t-td><dc-t-td style="padding: 14px 24px 14px 16px; border-top: 1px solid #CBD5E1"><span class="chip chip-blue"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5L20 7"></path></svg>Опановано</span></dc-t-td></dc-t-tr><dc-t-tr><dc-t-th scope="row" style="text-align: left; font-weight: 600; padding: 14px 16px 14px 24px; border-top: 1px solid #CBD5E1">Об’єктно-орієнтоване програмування</dc-t-th><dc-t-td style="padding: 14px 16px; border-top: 1px solid #CBD5E1">7</dc-t-td><dc-t-td style="padding: 14px 16px; border-top: 1px solid #CBD5E1">3 семестр</dc-t-td><dc-t-td style="padding: 14px 24px 14px 16px; border-top: 1px solid #CBD5E1"><span class="chip chip-blue"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12l5 5L20 7"></path></svg>Опановано</span></dc-t-td></dc-t-tr><dc-t-tr><dc-t-th scope="row" style="text-align: left; font-weight: 600; padding: 14px 16px 14px 24px; border-top: 1px solid #CBD5E1">Проєктування інформаційних систем</dc-t-th><dc-t-td style="padding: 14px 16px; border-top: 1px solid #CBD5E1">7</dc-t-td><dc-t-td style="padding: 14px 16px; border-top: 1px solid #CBD5E1">5 семестр</dc-t-td><dc-t-td style="padding: 14px 24px 14px 16px; border-top: 1px solid #CBD5E1"><span class="chip chip-amber"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 3"></path></svg>Вивчається</span></dc-t-td></dc-t-tr><dc-t-tr><dc-t-th scope="row" style="text-align: left; font-weight: 600; padding: 14px 16px 14px 24px; border-top: 1px solid #CBD5E1">Машинне навчання</dc-t-th><dc-t-td style="padding: 14px 16px; border-top: 1px solid #CBD5E1">6</dc-t-td><dc-t-td style="padding: 14px 16px; border-top: 1px solid #CBD5E1">5 семестр</dc-t-td><dc-t-td style="padding: 14px 24px 14px 16px; border-top: 1px solid #CBD5E1"><span class="chip chip-amber"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 3"></path></svg>Вивчається</span></dc-t-td></dc-t-tr><dc-t-tr><dc-t-th scope="row" style="text-align: left; font-weight: 600; padding: 14px 16px 14px 24px; border-top: 1px solid #CBD5E1">Тестування ПЗ</dc-t-th><dc-t-td style="padding: 14px 16px; border-top: 1px solid #CBD5E1">6</dc-t-td><dc-t-td style="padding: 14px 16px; border-top: 1px solid #CBD5E1">5 семестр</dc-t-td><dc-t-td style="padding: 14px 24px 14px 16px; border-top: 1px solid #CBD5E1"><span class="chip chip-amber"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 3"></path></svg>Вивчається</span></dc-t-td></dc-t-tr><dc-t-tr><dc-t-th scope="row" style="text-align: left; font-weight: 600; padding: 14px 16px 14px 24px; border-top: 1px solid #CBD5E1">Хмарні технології</dc-t-th><dc-t-td style="padding: 14px 16px; border-top: 1px solid #CBD5E1">4</dc-t-td><dc-t-td style="padding: 14px 16px; border-top: 1px solid #CBD5E1">5 семестр</dc-t-td><dc-t-td style="padding: 14px 24px 14px 16px; border-top: 1px solid #CBD5E1"><span class="chip chip-amber"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 3"></path></svg>Вивчається</span></dc-t-td></dc-t-tr><dc-t-tr><dc-t-th scope="row" style="text-align: left; font-weight: 600; padding: 14px 16px 14px 24px; border-top: 1px solid #CBD5E1">Переддипломна практика</dc-t-th><dc-t-td style="padding: 14px 16px; border-top: 1px solid #CBD5E1">6</dc-t-td><dc-t-td style="padding: 14px 16px; border-top: 1px solid #CBD5E1">8 семестр</dc-t-td><dc-t-td style="padding: 14px 24px 14px 16px; border-top: 1px solid #CBD5E1"><span class="chip chip-neutral"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="3"></circle></svg>Заплановано</span></dc-t-td></dc-t-tr><dc-t-tr><dc-t-th scope="row" style="text-align: left; font-weight: 600; padding: 14px 16px 14px 24px; border-top: 1px solid #CBD5E1">Кваліфікаційна робота</dc-t-th><dc-t-td style="padding: 14px 16px; border-top: 1px solid #CBD5E1">9</dc-t-td><dc-t-td style="padding: 14px 16px; border-top: 1px solid #CBD5E1">8 семестр</dc-t-td><dc-t-td style="padding: 14px 24px 14px 16px; border-top: 1px solid #CBD5E1"><span class="chip chip-neutral"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="3"></circle></svg>Заплановано</span></dc-t-td></dc-t-tr></dc-t-tbody></dc-t-table></div></section>
+</div>
+</main>
+</div><footer class="app-foot"><span>© 1917–2026 Херсонський державний університет</span><a href="mailto:it@kspu.edu">it@kspu.edu</a><a href="tel:+380963102636">+380 96 310 26 36</a></footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1247}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
